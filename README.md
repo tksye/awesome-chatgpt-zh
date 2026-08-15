@@ -103,6 +103,7 @@ ChatGPT在线指南，收集了各种ChatGPT资源生产力精选资源清单，
 | [文心一格](https://yige.baidu.com/)                          | AI艺术和创意辅助平台。                                       |
 | [Phygital+](https://phygital.plus/)                          | AI图像生成。                                                 |
 | [Beautiful.ai](https://www.beautiful.ai/)                    | AI生成PPT。                                                  |
+| [Eimu](https://eimu.art/)                        | 在线生成 GPT Image 2 / Nano Banana Pro 图片，登录即用，不用中转站、不用申请 API Key。 |
 
 ### [ChatGPT音频](#ChatGPT音频)
 | 名称链接                                      | 项目简述                                                   |
